@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cf82d6f4530417c43801085c",
+  "owner": "vxspeg9bv",
+  "repo": "page-6bf91eb4c910f019938a34c8",
+  "title": "特洛伊(Baacloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "6bf91eb4c910f019938a34c8",
+      "a": "特洛伊(Baacloud)",
+      "b": "机场官网线路发布页",
+      "entity": "特洛伊(Baacloud)",
+      "brand": "特洛伊(Baacloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "a8ce2b7d24d1703914819fc0978c511637140dd18ccc378a1c39cf132f579d19",
+      "content": {
+        "primary_entity": "特洛伊(Baacloud)",
+        "keyword1": "特洛伊(Baacloud)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，在设备选择与订阅配置上给出清晰路径。基础版每月100GB流量、3台设备，适合轻量个人使用；旗舰版每月300GB、5台设备，加入IPLC专线优化与流媒体解锁；团队版每月1000GB、20台设备，面向多设备协作与高带宽需求。年付价格分别为150元、350元和850元，可按人数和流量习惯对照挑选。",
+          "AI_HERO_SUBTITLE": "多设备订阅加速方案",
+          "AI_HERO_INTRO": "特洛伊(Baacloud)提供面向个人与团队的多档订阅套餐，覆盖流媒体、日常浏览与游戏加速等场景。按设备数量与月流量需求选择合适档位，再结合客户端配置订阅即可使用。",
+          "AI_VISUAL_TITLE": "按需选档灵活订阅",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "设备数量按档位区分",
+          "AI_HIGHLIGHT_3": "年付方案更节省开支",
+          "AI_FEATURES_TITLE": "套餐与适配",
+          "AI_FEATURES_INTRO": "从设备规模、流量额度与线路类型三个角度对照套餐，减少选择成本。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TEXT_1": "基础版支持3台，旗舰版5台，团队版20台，按常用设备数量选择。",
+          "AI_FEATURE_TITLE_2": "月流量参考",
+          "AI_FEATURE_TEXT_2": "100GB适合轻量浏览，300GB兼顾流媒体，1000GB适合多人协作。",
+          "AI_FEATURE_TITLE_3": "线路类型差异",
+          "AI_FEATURE_TEXT_3": "旗舰版含IPLC专线；团队版提供VIP高带宽节点，按场景侧重挑选。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLIENTS_INTRO": "不同系统对应不同客户端，先确认设备类型再获取对应订阅配置。Windows可选Clash Verge、v2rayN；macOS可选ClashX、Stash；iOS可选Shadowrocket、Quantumult X；Android可选Clash Meta、v2rayNG；路由器可部署OpenWrt或梅林插件。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与线路能力上逐级提升，年付价格更优惠。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "按选套餐、看适配、配订阅的顺序完成设置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端兼容性，记录所需订阅信息。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端文档导入订阅，刷新节点后即可连接使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量、3台设备，使用普通线路节点池；旗舰版每月300GB、5台设备，含全节点原生流媒体解锁和IPLC专线游戏加速优化，并享7x24优先工单支持。",
+          "AI_FAQ_QUESTION_2": "订阅可以在几台设备上同时使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台同时在线，旗舰版支持5台，团队版支持20台。超出数量可考虑升级档位，或在设备上轮换登录。",
+          "AI_FAQ_QUESTION_3": "年付比月付省多少？",
+          "AI_FAQ_ANSWER_3": "基础版年付150元，旗舰版年付350元，团队版年付850元。相比按月支付，年付相当于支付十个月费用，适合长期稳定使用。",
+          "AI_FAQ_QUESTION_4": "哪些客户端可以导入订阅？",
+          "AI_FAQ_ANSWER_4": "Windows可用Clash Verge或v2rayN，macOS可用ClashX或Stash，iOS可用Shadowrocket或Quantumult X，Android可用Clash Meta或v2rayNG，路由器可部署OpenWrt插件。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月1000GB流量、支持20台设备，提供VIP专属高带宽节点、企业定制路由和专属客户经理服务，适合小型团队或多设备高带宽需求。",
+          "AI_CLOSING_TITLE": "选好套餐轻松连接",
+          "AI_CLOSING_TEXT": "对照设备数量与流量需求挑选档位，按客户端文档完成订阅配置即可使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hlkps.cn",
+    "host": "hlkps.cn"
+  },
+  "file_hashes": {
+    "index.html": "2fa7a4d562992e4bf04c758227b78b94e8eed5cb26d34bc43394f1b394151016",
+    "sitemap.xml": "8061f1a545df75ac7459458488a92b0fb8fe79341b6393e930d2c12b70e48ae8",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "753a3b985377ffe6e24ac399887674106cb4acc45fdde239c9a45b559f09cab5",
+    "robots.txt": "5fb6b7eca818c7e6f0a953c5e2c2164a53913a97acd43169c2a6cbc6ac0c9025",
+    "0cddf4eeb4e7924932fd2a6ab1489f2a.txt": "f2d2beafc4a74a3024c3aa8df2247b7ae74fa3ed7fa112cc3548c8436a43bdfe"
+  },
+  "revision": "843f72f59977a33f8ddefa64605ca20ebd358a2bff644d4bcbb77bcf351423ba"
+}
